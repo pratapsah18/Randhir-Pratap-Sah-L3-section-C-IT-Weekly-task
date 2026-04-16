@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rees International</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+        }
+
+        .header {
+            border-bottom: 1px solid grey;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            width: 100px;
+            height: 60px;
+            border: 2px solid black;
+            text-align: center;
+            line-height: 60px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            padding: 5px 8px;
+            border: 1px solid grey;
+            color: black;
+            font-size: 13px;
+        }
+
+        .nav a.active {
+            background-color: #5b9bd5;
+            color: white;
+        }
+
+        .header-bottom {
+            text-align: right;
+            padding: 5px 20px;
+            font-size: 12px;
+            border-bottom: 1px solid grey;
+        }
+
+        .main {
+            padding: 20px;
+        }
+
+        .main h2 {
+            font-size: 26px;
+        }
+
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            width: 45%;
+            background-color: #f0f0f0;
+            padding: 15px;
+            box-sizing: border-box;
+            display: flex;
+            gap: 10px;
+        }
+
+        .company-logo {
+            width: 80px;
+            height: 70px;
+            border: 2px solid black;
+            text-align: center;
+            font-size: 11px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card-text h4 {
+            color: #5b9bd5;
+            margin: 0 0 3px 0;
+        }
+
+        .card-text p {
+            font-size: 12px;
+            margin: 5px 0;
+        }
+
+        .card-text hr {
+            margin: 5px 0;
+        }
+
+        .footer {
+            border-top: 1px solid grey;
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+            font-size: 12px;
+        }
+
+        .footer-col {
+            flex: 1;
+            border-right: 1px solid grey;
+            padding-right: 15px;
+        }
+
+        .footer-col:last-child {
+            border-right: none;
+        }
+
+        .footer-col a {
+            display: block;
+            text-decoration: none;
+            color: black;
+            margin-bottom: 3px;
+        }
+
+        .map-box {
+            width: 150px;
+            height: 120px;
+            border: 2px solid black;
+            text-align: center;
+            line-height: 120px;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">Logo</div>
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Services</a>
+        <a href="#" class="active">Who We Work With</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<div class="header-bottom">
+    Kathmandu, Nepal. Tel: 01-456789
+</div>
+
+<div class="main">
+    <h2>Who We Work With</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="company-logo">Company Logo</div>
+            <div class="card-text">
+                <h4>Samsung</h4>
+                <p>John Smith - CEO</p>
+                <hr>
+                <p>We have been working with Samsung for over 5 years. They provide excellent products and services to our customers.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="company-logo">Company Logo</div>
+            <div class="card-text">
+                <h4>Apple Inc</h4>
+                <p>Jane Doe - CEO</p>
+                <hr>
+                <p>Apple has been a great partner for us. Their innovative technology has helped us grow our business significantly.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="company-logo">Company Logo</div>
+            <div class="card-text">
+                <h4>Microsoft</h4>
+                <p>Bob Martin - CEO</p>
+                <hr>
+                <p>Microsoft provides us with great software solutions. We have completed many projects together over the years.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="company-logo">Company Logo</div>
+            <div class="card-text">
+                <h4>Google</h4>
+                <p>Sara Lee - CEO</p>
+                <hr>
+                <p>Google has helped us with our online presence. Their tools and platforms make our work much easier every day.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="footer">
+    <div class="footer-col">
+        <h4>Site Map</h4>
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Services</a>
+        <a href="#">Who We Work With</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-col">
+        <h4>Client Testimonials</h4>
+        <p>Working with this company has been a great experience. They are very professional and always deliver on time.</p>
+        <p>Ram Sharma,<br>Manager, Tech Nepal</p>
+    </div>
+
+    <div class="map-box">Google Map</div>
+
+    <div class="footer-col">
+        <h4>Where are we?</h4>
+        <p>New Baneshwor,<br>
+        Kathmandu,<br>
+        Nepal.<br>
+        Tel: 01-456789<br>
+        Mobile: 9800000000<br>
+        info@company.com</p>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise 7</title>
+</head>
+<body>
+
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr style="background-color: teal; color: white;">
+        <th>S.N.</th>
+        <th>Name</th>
+        <th>Image</th>
+    </tr>
+
+<script>
+var cars = ["Rolls Royce", "Porsche", "Ferrari", "Lamborghini"];
+
+for (var i = 1; i <= 4; i++)
+{
+    if (i % 2 == 0)
+    {
+        document.write("<tr style='background-color: lightgray;'>");
+    }
+    else
+    {
+        document.write("<tr style='background-color: #e0e0e0;'>");
+    }
+
+    document.write("<td>" + i + "</td>");
+    document.write("<td>" + cars[i-1] + "</td>");
+    document.write("<td><img src='img" + i + ".jpg' width='120'></td>");
+    document.write("</tr>");
+}
+</script>
+
+</table>
+
+</body>
+</html>
